@@ -1,0 +1,6 @@
+streamlit
+pymupdf
+chromadb
+python-dotenv
+google-genai
+groq
