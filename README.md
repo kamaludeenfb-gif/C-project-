@@ -1,6 +1,6 @@
 # AI StudyMate
 
-AI StudyMate is a Streamlit app for extracting text and metadata from PDFs and indexing the page chunks in ChromaDB.
+AI StudyMate is a Streamlit app for uploading PDFs, extracting page text and metadata, and indexing the pages in ChromaDB. The prototype includes a source-grounded excerpt view, an extractive summary, a sample quiz, and a demo progress dashboard.
 
 ## Architecture
 
